@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gautam Buddha School | Pakribarawan, Bihar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* Continuous Scrolling Ticker Animation */
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .animate-marquee {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 20s linear infinite;
+        }
+        /* Pauses the scroll when user hovers over it */
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+        
+        /* Fade-in Animation for Hero Content */
+        .fade-in-up {
+            animation: fadeInUp 1.5s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <div class="bg-green-900 text-white text-center py-2 text-xs md:text-sm font-medium px-4 tracking-wide">
+        Run by: Megha Educational and Social Welfare Trust
+    </div>
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-md p-4 sticky top-0 z-50 border-b border-gray-200">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            
+            <div class="flex items-center space-x-3">
+                <img src="_4f051164-1af7-4512-b98c-153246f98c8d.jfif" alt="School Logo" class="h-12 md:h-16 rounded-md object-contain">
+                <h1 class="text-xl md:text-2xl font-extrabold text-green-700 tracking-tight hidden sm:block">Gautam Buddha School</h1>
+            </div>
+
+            <ul class="hidden md:flex space-x-8 text-gray-700 font-semibold">
+                <li><a href="#home" class="hover:text-green-600 transition duration-300">Home</a></li>
+                <li><a href="#about" class="hover:text-green-600 transition duration-300">About Us</a></li>
+                <li><a href="#facilities" class="hover:text-green-600 transition duration-300">Facilities</a></li>
+                <li><a href="#contact" class="hover:text-green-600 transition duration-300">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="bg-green-100 border-b border-green-200 overflow-hidden flex items-center py-2 shadow-inner">
+        <div class="font-bold text-green-800 px-4 whitespace-nowrap bg-green-100 z-10 border-r border-green-300">
+            📢 Latest Updates
+        </div>
+        <div class="w-full overflow-hidden relative">
+            <div class="animate-marquee text-green-800 font-medium text-sm">
+                <span class="mx-8">🌟 Admissions Open for Academic Session 2026-2027! Please visit the campus office.</span>
+                <span class="mx-8">|</span>
+                <span class="mx-8">🏆 Annual Sports Day timings to be announced soon.</span>
+                <span class="mx-8">|</span>
+                <span class="mx-8">📅 Regular school timings are active. Parents are requested to check notebooks daily.</span>
+            </div>
+        </div>
+    </div>
+
+    <section id="home" class="relative w-full h-[600px] md:h-[700px] bg-cover bg-center bg-fixed flex items-center justify-center" style="background-image: url('school.jfif');">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-4 fade-in-up">
+            <span class="text-white font-extrabold uppercase tracking-widest text-xs md:text-sm bg-green-800 px-6 py-2 rounded-full mb-6 inline-block shadow-[0_4px_14px_rgba(0,0,0,0.7)] border border-green-400">🌟 New Session Starting Soon</span>
+            
+            <h2 class="text-5xl md:text-7xl font-extrabold text-white mt-4 mb-6 drop-shadow-2xl leading-tight">Empowering Minds, <br><span class="text-green-400">Shaping Futures</span></h2>
+            <p class="text-lg md:text-2xl text-gray-200 mb-10 drop-shadow-md font-light">Providing quality education, modern skills, and strong moral values to the children of Pakribarawan.</p>
+            <a href="#contact" class="bg-green-600 text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-green-500 hover:scale-105 transition transform duration-300 inline-block shadow-[0_10px_20px_rgba(22,163,74,0.3)]">Contact For Admission</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-4 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-4xl font-extrabold text-gray-900 mb-6">About Our Institution</h3>
+            <div class="w-24 h-1 bg-green-600 mx-auto mb-8 rounded-full"></div>
+            <p class="text-gray-600 leading-relaxed text-lg md:text-xl mb-6">
+                Gautam Buddha School is a premier educational institution located in Pakribarawan, Bihar. Run under the prestigious <strong class="text-green-800">Megha Educational and Social Welfare Trust</strong>, our school is dedicated to bridging the educational gap in rural communities. We combine academic excellence with holistic development to prepare students for a competitive world.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-lg md:text-xl">
+                We believe that every child deserves a safe, supportive, and stimulating environment to learn and grow. Our focus remains on nurturing local talent and guiding them towards a bright and successful future.
+            </p>
+        </div>
+    </section>
+
+    <section id="facilities" class="py-24 px-4 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-4xl font-extrabold text-center text-gray-900 mb-4">Our Key Facilities</h3>
+            <div class="w-24 h-1 bg-green-600 mx-auto mb-16 rounded-full"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl hover:-translate-y-3 transition-all duration-300 cursor-pointer border border-gray-100 group">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">👨‍🏫</div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-green-700 transition-colors">Experienced Faculty</h4>
+                    <p class="text-gray-500 leading-relaxed">Well-qualified and compassionate teachers committed to personal attention for every student.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl hover:-translate-y-3 transition-all duration-300 cursor-pointer border border-gray-100 group">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">🏫</div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-green-700 transition-colors">Smart Classrooms</h4>
+                    <p class="text-gray-500 leading-relaxed">Spacious, well-ventilated, and comfortable classrooms designed for focused learning.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl hover:-translate-y-3 transition-all duration-300 cursor-pointer border border-gray-100 group">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">💻</div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-green-700 transition-colors">Computer Lab</h4>
+                    <p class="text-gray-500 leading-relaxed">Basic digital literacy and practical learning setups to give students a modern edge.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-2xl hover:-translate-y-3 transition-all duration-300 cursor-pointer border border-gray-100 group">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-2xl mb-6 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">⚽</div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-green-700 transition-colors">Sports Ground</h4>
+                    <p class="text-gray-500 leading-relaxed">A big playground and equipment for physical fitness, sports, and cultural growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-900 text-white py-16 text-center border-t-4 border-green-600">
+        <div class="max-w-6xl mx-auto px-4">
+            <h4 class="text-4xl font-extrabold mb-3 text-white tracking-tight">Gautam Buddha <span class="text-green-500">School</span></h4>
+            <p class="text-lg text-gray-400 mb-8 font-medium">An Initiative by Megha Educational and Social Welfare Trust</p>
+            
+            <div class="max-w-lg mx-auto bg-gray-800 p-8 rounded-2xl shadow-lg space-y-4 text-left border border-gray-700">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-gray-700 p-3 rounded-full text-green-400">📍</div>
+                    <p class="text-gray-200"><strong>Address:</strong> Pakribarawan, Nawada District, Bihar - 805124</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="bg-gray-700 p-3 rounded-full text-green-400">📞</div>
+                    <p class="text-gray-200"><strong>Phone:</strong> +91 98765 43210</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="bg-gray-700 p-3 rounded-full text-green-400">✉️</div>
+                    <p class="text-gray-200"><strong>Email:</strong> contact@gautambuddhaschool.org</p>
+                </div>
+            </div>
+            
+            <p class="text-sm text-gray-500 pt-10 mt-10 border-t border-gray-800">© 2026 Gautam Buddha School. All Rights Reserved. <br> Built with passion for rural education.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
